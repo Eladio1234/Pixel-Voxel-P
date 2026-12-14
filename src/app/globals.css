@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-[#F7FAFD] text-brand-navy antialiased selection:bg-brand-blue/20 selection:text-brand-navy;
+
+  }
+}
+
+@layer utilities {
+  .bg-radial-hero {
+    background: radial-gradient(circle at 75% 20%, rgba(219, 234, 254, 0.7) 0%, rgba(240, 246, 255, 0.4) 40%, rgba(248, 250, 252, 0) 70%);
+  }
+  .bg-subtle-glow {
+    background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.08) 0%, rgba(255, 255, 255, 0) 70%);
+  }
+}
+
